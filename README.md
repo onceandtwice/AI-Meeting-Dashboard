@@ -15,6 +15,9 @@ Full-stack app to upload meeting notes and get AI-generated summaries, action it
 - **Database:** PostgreSQL (local, Supabase/RDS, or Docker).
 - **AI:** Gemini (via `google-genai`) or similar LLM provider.
 
+## Preview
+![AI Meeting Dashboard](docs/screenshot.png)
+
 ## Project Structure
 - `frontend/` – React app (Vite). Components for upload, list, detail, and action items. API client in `src/services/api.ts`.
 - `backend/` – FastAPI app. Routes in `app/routers/meetings.py`, DB models in `app/models.py`, schemas in `app/schemas.py`, AI client in `app/ai_service.py`.
